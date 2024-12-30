@@ -1,6 +1,6 @@
 # PipaPico Wiki
 
-Este documento único integra toda la información de diseño, código y estado del proyecto **PipaPico**.
+Información de diseño, código y estado del proyecto **PipaPico**.
 Utiliza la placa **RP2040-Zero** junto a la cámara **OV7670** para detectar pipas de forma unitaria y dispensarlas con precisión.
 
 ## 1. Introducción
